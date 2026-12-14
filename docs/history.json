@@ -54,5 +54,12 @@
     "std_mean_latest": 14.29,
     "fast_within_7d_pct": 23.1,
     "serviceability_pct": 98.3
+  },
+  {
+    "date": "2026-12-14 09:37 UTC",
+    "fast_mean_latest": 8.02,
+    "std_mean_latest": 16.07,
+    "fast_within_7d_pct": 36.8,
+    "serviceability_pct": 98.2
   }
 ]
